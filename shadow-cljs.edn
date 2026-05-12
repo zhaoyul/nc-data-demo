@@ -1,0 +1,15 @@
+{:source-paths ["src"]
+ :dependencies [[reagent "2.0.1"]
+                [re-frame "1.4.3"]
+                [cljs-ajax "0.8.4"]]
+ :builds
+ {:app
+  {:target :browser
+   :output-dir "resources/public/js"
+   :asset-path "/js"
+   :modules {:app {:entries [nc-viewer.frontend.app]
+                   :init-fn nc-viewer.frontend.app/init}}
+   :devtools {:watch-dir "resources/public"
+              :after-load nc-viewer.frontend.app/mount}
+   :compiler-options {:output-feature-set :es-next
+                      :infer-externs :auto}}}}

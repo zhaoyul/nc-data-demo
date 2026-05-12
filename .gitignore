@@ -1,0 +1,16 @@
+# Build artifacts
+target/
+.cpcache/
+.shadow-cljs/
+node_modules/
+
+# Compiled JS (regenerate with: npx shadow-cljs compile app)
+resources/public/js/cljs-runtime/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store

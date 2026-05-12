@@ -1,0 +1,10 @@
+{:nc-viewer.server/server
+ {:port #long #or [#env PORT 3000]
+  :join? false
+  :handler [:ref :nc-viewer.web.routes/app]}
+
+ :nc-viewer.web.routes/app
+ {:routes [:ref :nc-viewer.web.routes/routes]}
+
+ :nc-viewer.web.routes/routes
+ {}}

@@ -1,0 +1,7 @@
+[{:name "【叶绿素浓度】qingdao_chl.nc" :size 44652}
+ {:name "【溶解氧】qingdao_O2.nc" :size 44660}
+ {:name "【PH值】qingdao_ph.nc" :size 52342}
+ {:name "【二氧化碳】qingdao_co2.nc" :size 29594}
+ {:name "【海表温度】qingdao_cmems_sst_data.nc" :size 24347}
+ {:name "【硝酸盐、磷酸盐、硅酸盐】qingdao_nutrients.nc" :size 61093}
+ {:name "【海表温度、盐度】qingdao_temp_sal.nc" :size 118852}]

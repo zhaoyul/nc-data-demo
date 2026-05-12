@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: #f0f2f5;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.chart-container {
+  width: 100%;
+  height: 400px;
+}
+
+.structure-tree .ant-tree-treenode {
+  width: 100%;
+}
+
+.variable-tag {
+  margin-right: 4px;
+}
